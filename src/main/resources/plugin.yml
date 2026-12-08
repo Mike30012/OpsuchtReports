@@ -1,0 +1,10 @@
+name: OpsuchtReports
+version: 1.0
+main: de.mike.reports.ReportPlugin
+api-version: '1.21'
+commands:
+  report:
+    description: Meldet einen Spieler
+  reports:
+    description: Verwaltet offene Reports
+    permission: report.admin
