@@ -9,6 +9,6 @@ public class ReportPlugin extends JavaPlugin {
         ReportManager manager = new ReportManager(this);
         getCommand("report").setExecutor(manager);
         getCommand("reports").setExecutor(manager);
-        getServer().getPluginManager().registerEvents(manager, this);
+        getServer().getPluginManager().registerEvents(new ReportListener(manager), this);
     }
 }
